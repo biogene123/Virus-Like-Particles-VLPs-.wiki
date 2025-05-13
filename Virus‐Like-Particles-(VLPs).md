@@ -1,0 +1,2 @@
+Creative Biogene offers a state-of-the-art platform for high-quality [Virus-Like Particles (VLPs)](https://www.creative-biogene.com/products/virus-like-particles-vlps.html). Through our proprietary technology, we provide an array of VLPs and continue to innovate new types. Our platform promises efficient and reliable VLPs production, advancing not only current VLPs demand but also the development of novel VLP-based solutions.
+
